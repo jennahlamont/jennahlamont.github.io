@@ -197,6 +197,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .insp .eyebrow::before{background:var(--butter)}
 .insp em{color:var(--butter)}
 .insp .lead{color:#f3dfe3}
+.rgroup{color:#fff;font-size:30px;margin:26px 0 14px;display:flex;align-items:center;gap:12px}
+.rgroup::after{content:"";flex:1;height:1px;background:rgba(246,231,168,.35)}
 .reels{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;-webkit-overflow-scrolling:touch}
 .reel{flex:0 0 min(330px,82vw);scroll-snap-align:start;background:#fff;color:var(--ink);border-radius:22px;overflow:hidden}
 .reel .top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--bordeaux)}
@@ -364,7 +366,10 @@ footer .logo{font-size:30px}
     <p class="lead">Referenties voor de stijl, de shots of het tempo dat ik voor ogen heb.</p>
     <p class="hint">Swipe of scroll opzij voor alle voorbeelden →</p>
   </div></div>
-  <div class="reels" id="reels"></div>
+  <h3 class="rgroup">Ontbijt inspiratie</h3>
+  <div class="reels" id="reels-ontbijt"></div>
+  <h3 class="rgroup">Content inspiratie</h3>
+  <div class="reels" id="reels-content"></div>
 </div></section>
 
 <!-- AANPAK -->
@@ -571,16 +576,14 @@ function show(i){scenes.forEach((s,j)=>s.classList.toggle('on',j===i));cap.inner
 show(0);setInterval(()=>{cur=(cur+1)%SHOTS.length;show(cur)},DUR);
 
 /* ---------- inspiration reels ---------- */
-const REELS=[
- {id:'Deq1a7OiWsr',w:'Inspiratie 1'},
- {id:'Dft_vHkzpNh',w:'Inspiratie 2'},
- {id:'DUGqIvbD7GD',w:'Inspiratie 3'},
- {id:'DQo_gh3CER2',w:'Inspiratie 4'}
-];
-const reels=document.getElementById('reels');
-REELS.forEach((r,i)=>{reels.insertAdjacentHTML('beforeend',`<div class="reel"><div class="top"><span>${r.w}</span><span>0${i+1}/0${REELS.length}</span></div>
- <iframe src="https://www.instagram.com/reel/${r.id}/embed/" loading="lazy" allowtransparency="true" allow="encrypted-media" title="Instagram reel ${i+1}"></iframe>
- <div class="why"><a href="https://www.instagram.com/reel/${r.id}/" target="_blank" rel="noopener">Open op Instagram →</a></div></div>`)});
+const GROUPS={
+ 'reels-ontbijt':['Deq1a7OiWsr','Dft_vHkzpNh','DRei_-pDdS7','Dd5GtF6RUo_','DUyHsjZDLGT'],
+ 'reels-content':['DUGqIvbD7GD','DQo_gh3CER2','Ddq5ERHAxrk']
+};
+Object.entries(GROUPS).forEach(([gid,ids])=>{const box=document.getElementById(gid);
+ ids.forEach((id,i)=>{box.insertAdjacentHTML('beforeend',`<div class="reel"><div class="top"><span>Inspiratie ${i+1}</span><span>0${i+1}/0${ids.length}</span></div>
+ <iframe src="https://www.instagram.com/reel/${id}/embed/" loading="lazy" allowtransparency="true" allow="encrypted-media" title="Instagram reel ${i+1}"></iframe>
+ <div class="why"><a href="https://www.instagram.com/reel/${id}/" target="_blank" rel="noopener">Open op Instagram →</a></div></div>`)})});
 
 /* ---------- copy + reveal ---------- */
 document.getElementById('copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText('margaux@maften.com').then(()=>{e.target.textContent='Gekopieerd ✓';setTimeout(()=>e.target.textContent='Kopieer',2000)})};
