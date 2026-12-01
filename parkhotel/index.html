@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#6b1d36">
+<title>Jennah Lamont × Parkhotel Gent · Voorstel ontbijtvideo</title>
+<meta name="description" content="Voorstel van Jennah Lamont voor een horizontale ontbijtvideo voor Parkhotel Gent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bordeaux:#6b1d36;--bordeaux-deep:#4a1024;--bordeaux-soft:#8d3a55;
+  --blush:#fbf3f1;--rose:#f2dcd7;--rose-2:#e8c5be;--ink:#2a1519;--muted:#7d6267;
+  --cream:#fffaf8;--butter:#f6e7a8;--butter-2:#fbf3cf;--pop:#f0306e;
+  --pad:clamp(18px,4vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+html,body{margin:0}
+body{background:var(--blush);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:hidden}
+body.lb-open{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img,video{display:block;max-width:100%}
+em{font-style:italic;color:var(--bordeaux)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(64px,9vw,120px) 0}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(36px,4.8vw,64px);line-height:1.02;margin:12px 0 18px;letter-spacing:-.01em}
+h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:26px;line-height:1.1;margin:0 0 8px}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--bordeaux-soft);font-weight:600;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--pop)}
+.lead{font-size:18px;color:#4b3236;max-width:640px;margin:0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:38px}
+
+/* ticker */
+.ticker{background:var(--bordeaux);color:#f6e6e2;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;overflow:hidden;white-space:nowrap;height:34px;display:flex;align-items:center}
+.ticker-track{display:inline-flex;width:max-content;gap:28px;padding-left:28px;animation:tick 38s linear infinite}
+.ticker-track span{display:inline-flex;align-items:center;gap:28px}
+.ticker-track span::after{content:"✦";color:var(--butter);font-size:9px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:40;background:rgba(251,243,241,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(232,197,190,.6)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:"Mrs Saint Delafield",cursive;font-size:34px;color:var(--bordeaux);line-height:1;padding-top:6px;white-space:nowrap}
+.logo small{font-family:Jost,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-left:10px;font-weight:500;vertical-align:middle}
+.links{display:flex;gap:26px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.links a{position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--pop);transition:right .35s}
+.links a:hover::after{right:0}
+@media(max-width:860px){.links{display:none}.logo small{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:99px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:transform .25s,box-shadow .25s,background .25s;border:0}
+.btn-main{background:var(--bordeaux);color:#fff;box-shadow:0 10px 28px -12px rgba(107,29,54,.7)}
+.btn-main:hover{transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--bordeaux);color:var(--bordeaux);background:transparent}
+.btn-ghost:hover{background:var(--rose)}
+.arrow{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--pop);color:#fff}
+.arrow svg{width:10px;height:10px}
+
+/* hero */
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(56px,8vw,100px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center}
+@media(max-width:920px){.hero .wrap{grid-template-columns:1fr}.tv-note{display:none}.tv-wrap{padding-top:0}}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(50px,6.4vw,100px);line-height:.96;margin:18px 0 22px;letter-spacing:-.015em}
+.hero h1 .script{font-family:"Mrs Saint Delafield",cursive;font-weight:400;font-size:.9em;color:var(--pop);display:inline-block;transform:rotate(-4deg) translateY(.08em);margin-left:.05em}
+.hero .lead{margin-bottom:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid var(--rose-2);font-size:13px;font-weight:500;color:var(--bordeaux)}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--butter);box-shadow:0 0 0 2px #e8d27a inset}
+
+/* tv */
+.tv-wrap{position:relative;padding-top:40px}
+.tv{position:relative;background:#1b0a10;border-radius:18px;padding:10px;box-shadow:0 40px 80px -40px rgba(74,16,36,.75),inset 0 0 0 1px rgba(255,255,255,.08)}
+.tv-screen{position:relative;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:var(--butter-2)}
+.tv-stand{width:30%;height:16px;margin:0 auto;background:linear-gradient(#2b0f19,#14060a);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.tv-foot{width:44%;height:7px;margin:0 auto;border-radius:6px;background:#14060a}
+.tv .scene{position:absolute;inset:0;opacity:0;transition:opacity .9s}
+.tv .scene.on{opacity:1}
+.tv .scene svg{width:100%;height:100%;animation:none}
+.tv .scene.on svg{animation:kb 4.2s ease-out forwards}
+@keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.07)}}
+.tv-cap{position:absolute;left:4%;bottom:7%;z-index:3;background:rgba(255,250,248,.92);border-radius:99px;padding:7px 14px;font-size:clamp(10px,1.3vw,13px);font-weight:600;letter-spacing:.06em;color:var(--bordeaux);display:flex;gap:8px;align-items:center}
+.tv-cap b{color:var(--pop)}
+.tv-rec{position:absolute;right:4%;top:6%;z-index:3;background:rgba(255,250,248,.92);padding:5px 10px;border-radius:99px;font-size:11px;letter-spacing:.18em;font-weight:600;color:var(--bordeaux);display:flex;align-items:center;gap:6px}
+.tv-rec::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pop);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.tv-prog{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(107,29,54,.15);z-index:3}
+.tv-prog i{display:block;height:100%;width:0;background:var(--pop)}
+.tv-note{position:absolute;right:8px;top:-46px;font-family:"Mrs Saint Delafield",cursive;font-size:34px;color:var(--bordeaux);transform:rotate(4deg)}
+.tv-note::after{content:"↓";font-family:Jost;font-size:18px;margin-left:6px}
+.tv-sub{margin-top:14px;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+
+/* SVG storyboard styling */
+.ln{fill:none;stroke:var(--bordeaux);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ln.thin{stroke-width:1}
+.ln.pop{stroke:var(--pop)}
+.f-r{fill:var(--rose)}.f-b{fill:var(--butter)}.f-w{fill:#fff}.f-c{fill:var(--cream)}.f-d{fill:var(--bordeaux)}.f-p{fill:var(--pop)}
+.sv-t{font-family:"Cormorant Garamond",serif;fill:var(--bordeaux)}
+
+/* WORK */
+.werk{background:var(--cream)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{border:1px solid var(--rose-2);background:#fff;border-radius:99px;padding:9px 16px;font-size:13px;font-weight:500;color:var(--muted)}
+.tabs button.on{background:var(--bordeaux);color:#fff;border-color:var(--bordeaux)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.card{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:9/16;background:#e9d6d1;cursor:pointer;box-shadow:0 22px 40px -30px rgba(74,16,36,.7);transition:transform .35s}
+.card:hover{transform:translateY(-4px)}
+.card img,.card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card video{opacity:0;transition:opacity .3s}
+.card.playing video{opacity:1}
+.card .ov{position:absolute;inset:auto 0 0 0;padding:44px 14px 14px;background:linear-gradient(transparent,rgba(42,10,20,.82));color:#fff}
+.card .ov small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+.card .ov b{font-weight:500;font-size:15px;line-height:1.25;display:block;margin-top:3px}
+.card .play{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:rgba(255,250,248,.9);display:grid;place-items:center}
+.card .play svg{width:12px;height:12px;fill:var(--bordeaux);margin-left:2px}
+.card .tag{position:absolute;top:12px;left:12px;background:var(--butter);color:var(--bordeaux);font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:99px}
+.proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.proof div{flex:1 1 220px;background:#fff;border:1px solid var(--rose);border-radius:18px;padding:18px 20px}
+.proof b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;color:var(--bordeaux);display:block;line-height:1}
+.proof span{font-size:14px;color:var(--muted)}
+
+/* IDEA */
+.goal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:860px){.goal{grid-template-columns:1fr}}
+.goal article{background:#fff;border-radius:24px;padding:28px;border:1px solid var(--rose);position:relative;overflow:hidden}
+.goal article .n{position:absolute;right:18px;top:6px;font-family:"Cormorant Garamond",serif;font-size:76px;color:var(--rose);line-height:1}
+.goal article .ic{width:48px;height:48px;border-radius:14px;background:var(--butter-2);display:grid;place-items:center;margin-bottom:16px}
+.goal article .ic svg{width:26px;height:26px}
+.goal p{margin:0;color:#4b3236}
+.formats{margin-top:26px;display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:stretch}
+@media(max-width:860px){.formats{grid-template-columns:1fr}}
+.fmt{border-radius:24px;padding:26px;display:flex;gap:22px;align-items:center}
+.fmt.h{background:var(--bordeaux);color:#fff}
+.fmt.v{background:var(--rose)}
+.fmt .shape{flex:0 0 auto;border:2px solid currentColor;border-radius:8px;display:grid;place-items:center;font-size:12px;font-weight:600;letter-spacing:.1em}
+.fmt.h .shape{width:120px;height:68px;border-color:var(--butter);color:var(--butter)}
+.fmt.v .shape{width:44px;height:78px;color:var(--bordeaux)}
+.fmt h3{color:inherit}
+.fmt p{margin:0;font-size:15px;opacity:.92}
+
+/* STORYBOARD */
+.sb{background:var(--cream)}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:980px){.board{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.board{grid-template-columns:1fr}}
+.shot{background:#fff;border-radius:22px;padding:12px 12px 20px;border:1px solid var(--rose);box-shadow:0 22px 40px -36px rgba(74,16,36,.6)}
+.frame{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--butter-2)}
+.frame svg{width:100%;height:100%}
+.frame .no{position:absolute;left:10px;top:10px;background:var(--bordeaux);color:#fff;font-size:11px;font-weight:600;letter-spacing:.12em;border-radius:99px;padding:4px 10px}
+.frame .sec{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.92);color:var(--bordeaux);font-size:11px;font-weight:600;border-radius:99px;padding:4px 10px}
+.shot .body{padding:16px 8px 0}
+.shot .cam{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.shot .cam span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--bordeaux-soft);background:var(--blush);border-radius:99px;padding:5px 10px}
+.shot p{margin:0;font-size:15px;color:#4b3236}
+.timeline{margin-top:34px;background:#fff;border-radius:18px;border:1px solid var(--rose);padding:18px 20px}
+.timeline .bar{display:flex;height:16px;border-radius:99px;overflow:hidden;margin:10px 0 8px}
+.timeline .bar i{display:block;height:100%}
+.timeline .lbl{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.timeline .t{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+.timeline .t b{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--bordeaux)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+/* MOOD */
+.mood-grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(90px,11vw,150px);gap:12px}
+.mood-grid figure{margin:0;border-radius:18px;overflow:hidden;position:relative}
+.mood-grid img{width:100%;height:100%;object-fit:cover}
+.mood-grid figure:nth-child(1){grid-column:span 3;grid-row:span 2}
+.mood-grid figure:nth-child(2){grid-column:span 3}
+.mood-grid figure:nth-child(3){grid-column:span 2}
+.mood-grid figure:nth-child(4){grid-column:span 1}
+.mood-grid figure:nth-child(5){grid-column:span 2}
+.mood-grid figure:nth-child(6){grid-column:span 2}
+.mood-grid figure:nth-child(7){grid-column:span 2}
+.mood-grid .word{background:var(--bordeaux);color:var(--butter);display:grid;place-items:center;font-family:"Mrs Saint Delafield",cursive;font-size:clamp(30px,4vw,52px)}
+@media(max-width:700px){.mood-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:120px}.mood-grid figure{grid-column:span 1!important;grid-row:span 1!important}.mood-grid figure:nth-child(1){grid-column:span 2!important;grid-row:span 2!important}}
+.feel{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+@media(max-width:860px){.feel{grid-template-columns:repeat(2,1fr)}}
+.feel div{border-top:2px solid var(--bordeaux);padding-top:14px}
+.feel b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--bordeaux)}
+.feel span{font-size:14.5px;color:#4b3236}
+.palette{display:flex;gap:8px;margin-top:22px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.palette i{width:34px;height:34px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.06)}
+
+/* INSPIRATION */
+.insp{background:var(--bordeaux);color:#fff}
+.insp .eyebrow{color:var(--butter)}
+.insp .eyebrow::before{background:var(--butter)}
+.insp em{color:var(--butter)}
+.insp .lead{color:#f3dfe3}
+.reels{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;-webkit-overflow-scrolling:touch}
+.reel{flex:0 0 min(330px,82vw);scroll-snap-align:start;background:#fff;color:var(--ink);border-radius:22px;overflow:hidden}
+.reel .top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--bordeaux)}
+.reel iframe{display:block;width:100%;height:560px;border:0;background:var(--blush)}
+.reel .why{padding:12px 16px 16px;font-size:14px;color:#4b3236;border-top:1px solid var(--rose)}
+.reel .why a{color:var(--pop);font-weight:600}
+.hint{font-size:13px;color:#f3dfe3;opacity:.8;margin-top:6px}
+
+/* APPROACH */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+@media(max-width:980px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--rose);border-radius:20px;padding:22px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--pop);line-height:1;display:block;margin-bottom:10px}
+.step b{display:block;font-size:16px;margin-bottom:4px}
+.step span{font-size:14.5px;color:#4b3236}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.box{border-radius:24px;padding:28px}
+.box.y{background:var(--butter-2);border:1px solid #efe0a0}
+.box.r{background:#fff;border:1px solid var(--rose)}
+.box ul{margin:12px 0 0;padding:0;list-style:none}
+.box li{position:relative;padding:9px 0 9px 28px;border-bottom:1px dashed rgba(107,29,54,.18);font-size:15.5px}
+.box li:last-child{border-bottom:0}
+.box li::before{content:"✦";position:absolute;left:4px;top:9px;color:var(--pop);font-size:12px}
+.box.r li::before{content:"?";font-family:"Cormorant Garamond",serif;font-weight:600;font-size:18px;top:5px;color:var(--bordeaux)}
+
+/* BONUS + CTA */
+.bonus{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;background:var(--rose);border-radius:30px;padding:clamp(26px,4vw,52px)}
+@media(max-width:860px){.bonus{grid-template-columns:1fr}}
+.pack{display:flex;gap:16px;justify-content:center;align-items:flex-end}
+.pack .p{background:#fff;border-radius:16px;padding:10px;box-shadow:0 20px 40px -26px rgba(74,16,36,.6);text-align:center;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--bordeaux)}
+.pack .p div{border-radius:10px;overflow:hidden;margin-bottom:8px;background:var(--butter-2)}
+.pack .p.h div{width:200px;aspect-ratio:16/9}
+.pack .p.v div{width:84px;aspect-ratio:9/16}
+.pack .p img{width:100%;height:100%;object-fit:cover}
+.pack .plus{font-family:"Cormorant Garamond",serif;font-size:44px;color:var(--bordeaux);align-self:center}
+
+.cta{text-align:center}
+.cta h2{max-width:820px;margin-left:auto;margin-right:auto}
+.mailbox{display:inline-flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--rose-2);border-radius:99px;padding:8px 8px 8px 22px;margin:22px 0 18px;flex-wrap:wrap;justify-content:center}
+.mailbox small{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.mailbox b{font-weight:500;color:var(--bordeaux)}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{padding:30px var(--pad);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-top:1px solid var(--rose-2);font-size:13px;color:var(--muted)}
+footer .logo{font-size:30px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(42,10,20,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb video{max-height:86vh;max-width:min(92vw,480px);border-radius:22px;background:#000;box-shadow:0 0 0 8px #1b0a10,0 40px 80px rgba(0,0,0,.6)}
+.lb .x{position:absolute;top:18px;right:18px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--bordeaux);font-size:22px}
+.lb .lbl{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span>Voorstel voor Parkhotel Gent</span><span>Ontbijtvideo</span><span>Horizontaal voor jullie tv-schermen</span><span>Gemaakt door Jennah Lamont</span><span>UGC creator · Gent</span>
+  <span>Voorstel voor Parkhotel Gent</span><span>Ontbijtvideo</span><span>Horizontaal voor jullie tv-schermen</span><span>Gemaakt door Jennah Lamont</span><span>UGC creator · Gent</span>
+</div></div>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">Jennah Lamont <small>× Parkhotel Gent</small></a>
+  <div class="links"><a href="#werk">Mijn werk</a><a href="#idee">Het idee</a><a href="#storyboard">Storyboard</a><a href="#inspiratie">Inspiratie</a><a href="#aanpak">Aanpak</a></div>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="eyebrow">Voorstel · ontbijtvideo</div>
+    <h1>Goedemorgen, <span class="script">Parkhotel</span></h1>
+    <p class="lead">Een sfeervolle ontbijtvideo voor de tv-schermen in jullie hotel. Gasten zien hoe het ontbijt eruitziet, hoe gezellig de ontbijtzaal is, en krijgen zin om morgenochtend aan te schuiven.</p>
+    <div class="ctas">
+      <a class="btn btn-main" href="#storyboard">Bekijk het storyboard <span class="arrow"><svg viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      <a class="btn btn-ghost" href="#werk">Mijn werk</a>
+    </div>
+    <div class="meta-row">
+      <span class="chip"><i></i>Horizontaal 16:9</span>
+      <span class="chip"><i></i>Voor tv-schermen</span>
+      <span class="chip"><i></i>Ontbijt-upsell</span>
+    </div>
+  </div>
+  <div class="tv-wrap">
+    <div class="tv-note">zo ziet je scherm eruit</div>
+    <div class="tv"><div class="tv-screen" id="tv">
+      <div class="tv-rec">PARKHOTEL TV</div>
+      <div class="tv-cap" id="tvCap"><b>01</b><span>Binnenkomen in de ontbijtzaal</span></div>
+      <div class="tv-prog"><i id="tvProg"></i></div>
+    </div></div>
+    <div class="tv-stand"></div><div class="tv-foot"></div>
+    <div class="tv-sub">Animatie van het storyboard · de echte video wordt gefilmd bij jullie</div>
+  </div>
+</div></header>
+
+<!-- WERK -->
+<section class="werk" id="werk"><div class="wrap">
+  <div class="sec-head reveal">
+    <div>
+      <div class="eyebrow">01 · Mijn werk</div>
+      <h2>Eten en sfeer die je <em>bijna kan proeven.</em></h2>
+      <p class="lead">Een selectie van mijn video's. Food en horeca staan bovenaan, omdat die het dichtst bij jullie ontbijt liggen. Tik op een video om hem met geluid te bekijken.</p>
+    </div>
+    <div class="tabs" id="tabs">
+      <button class="on" data-f="food">Food &amp; horeca</button>
+      <button data-f="life">Lifestyle, fashion &amp; beauty</button>
+      <button data-f="all">Alles</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="proof reveal">
+    <div><b>Herhaalde</b><span>samenwerkingen met merken die terugkomen</span></div>
+    <div><b>2 merken</b><span>gebruikten mijn video achteraf als betaalde ad</span></div>
+    <div><b>Gent</b><span>lokaal, flexibel en snel ter plaatse</span></div>
+  </div>
+</div></section>
+
+<!-- IDEE -->
+<section id="idee"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <div class="eyebrow">02 · Het idee</div>
+    <h2>Eén video die het ontbijt <em>verkoopt</em>, zonder dat iemand iets hoeft te zeggen.</h2>
+  </div></div>
+  <div class="goal">
+    <article class="reveal"><span class="n">1</span><div class="ic"><svg viewBox="0 0 24 24" class="ln"><rect x="3" y="5" width="18" height="11" rx="2"/><path d="M9 20h6M12 16v4"/></svg></div>
+      <h3>Waar</h3><p>Op de tv-schermen in het hotel, waar gasten hem terloops zien, ook zonder geluid. Daarom horizontaal en visueel sterk.</p></article>
+    <article class="reveal"><span class="n">2</span><div class="ic"><svg viewBox="0 0 24 24" class="ln"><path d="M5 11h14l-1.5 7a2 2 0 0 1-2 1.6h-7A2 2 0 0 1 6.5 18z"/><path d="M19 12h1.5a2 2 0 0 1 0 4H18M9 4c-1 1.2 1 2 0 3.4M13 4c-1 1.2 1 2 0 3.4"/></svg></div>
+      <h3>Wat</h3><p>Het ontbijt en de sfeer van de ontbijtzaal: binnenkomen, opscheppen, close-ups, een gedekte tafel van bovenaf, genieten en de gezellige drukte.</p></article>
+    <article class="reveal"><span class="n">3</span><div class="ic"><svg viewBox="0 0 24 24" class="ln"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></div>
+      <h3>Waarom</h3><p>Gasten zonder ontbijt in hun boeking zien wat ze missen en boeken het alsnog bij. Gasten met ontbijt kijken er al naar uit.</p></article>
+  </div>
+  <div class="formats">
+    <div class="fmt h reveal"><div class="shape">16:9</div><div><h3>Hoofdvideo · horizontaal</h3><p>Gemaakt voor de tv-schermen. Rustig tempo, loopt vlot in een loop en werkt ook zonder geluid.</p></div></div>
+    <div class="fmt v reveal"><div class="shape">9:16</div><div><h3>Optie · verticaal</h3><p>Met dezelfde draaidag kan ik ook een verticale versie maken voor jullie socials.</p></div></div>
+  </div>
+</div></section>
+
+<!-- STORYBOARD -->
+<section class="sb" id="storyboard"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <div class="eyebrow">03 · Storyboard</div>
+    <h2>Van de deur tot de <em>laatste slok koffie.</em></h2>
+    <p class="lead">Zo bouw ik de video op, shot per shot. De timing is een richtlijn: we stemmen de lengte af op jullie schermen.</p>
+  </div></div>
+  <div class="board" id="board"></div>
+  <div class="timeline reveal">
+    <div class="t"><b>± 45 seconden in totaal</b><div class="legend" id="legend"></div></div>
+    <div class="bar" id="bar"></div>
+    <div class="lbl"><span>0:00</span><span>loopt naadloos opnieuw</span><span>0:45</span></div>
+  </div>
+</div></section>
+
+<!-- MOOD -->
+<section id="mood"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <div class="eyebrow">04 · Look &amp; feel</div>
+    <h2>Warm, clean en <em>aesthetic.</em></h2>
+    <p class="lead">Beelden uit mijn eigen video's. Dezelfde look breng ik naar jullie ontbijtzaal, maar dan horizontaal gefilmd.</p>
+  </div></div>
+  <div class="mood-grid reveal">
+    <figure><img src="mood/brunchbord.jpg" alt="Brunchborden met toast en fruit"></figure>
+    <figure><img src="mood/vitrine.jpg" alt="Gebak in een vitrine"></figure>
+    <figure><img src="mood/latte.jpg" alt="Cappuccino met latte art"></figure>
+    <figure class="word">yum</figure>
+    <figure><img src="mood/croissant.jpg" alt="Croissant op een bordje"></figure>
+    <figure><img src="mood/koekjes.jpg" alt="Croissants en koekjes op een toog"></figure>
+    <figure><img src="mood/koffie-tafel.jpg" alt="Koffie op een tafel"></figure>
+  </div>
+  <div class="feel">
+    <div class="reveal"><b>Licht</b><span>Zacht ochtendlicht, liefst bij de ramen. Geen harde flits.</span></div>
+    <div class="reveal"><b>Tempo</b><span>Rustig en vloeiend, met trage camerabewegingen. Past bij een hotelscherm.</span></div>
+    <div class="reveal"><b>Details</b><span>Close-ups met textuur: krokante croissant, koffie die wordt ingeschonken, vers fruit.</span></div>
+    <div class="reveal"><b>Tekst</b><span>Minimaal en in jullie huisstijl, zodat het beeld het werk doet.</span></div>
+  </div>
+</div></section>
+
+<!-- INSPIRATIE -->
+<section class="insp" id="inspiratie"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <div class="eyebrow">05 · Inspiratie</div>
+    <h2>Video's die de <em>vibe</em> vatten.</h2>
+    <p class="lead">Referenties voor de stijl, de shots en het tempo dat ik voor ogen heb.</p>
+    <p class="hint">Swipe of scroll opzij voor alle voorbeelden →</p>
+  </div></div>
+  <div class="reels" id="reels"></div>
+</div></section>
+
+<!-- AANPAK -->
+<section id="aanpak"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <div class="eyebrow">06 · Aanpak</div>
+    <h2>Zo gaan we <em>te werk.</em></h2>
+  </div></div>
+  <div class="steps">
+    <div class="step reveal"><b>Afstemmen</b><span>We overlopen het idee, jullie wensen en de schermen waarop de video komt.</span></div>
+    <div class="step reveal"><b>Draaidag</b><span>Ik film tijdens een echte ontbijtservice, voor de natuurlijke, gezellige drukte.</span></div>
+    <div class="step reveal"><b>Montage</b><span>Ik monteer de horizontale video, met muziek en tekst in jullie stijl.</span></div>
+    <div class="step reveal"><b>Feedback</b><span>Jullie bekijken een eerste versie en ik verwerk jullie opmerkingen.</span></div>
+    <div class="step reveal"><b>Levering</b><span>Een eindversie, klaar voor jullie tv-schermen.</span></div>
+  </div>
+  <div class="two">
+    <div class="box y reveal">
+      <h3>Goed om te weten</h3>
+      <ul>
+        <li>Herkenbare gasten film ik alleen met hun toestemming. Anders werk ik met personeel of figuranten, of film ik gasten onherkenbaar (van achteren of onscherp).</li>
+        <li>Een klein bordje aan de ingang, zoals "Vandaag filmen we in de ontbijtzaal", maakt het voor gasten duidelijk.</li>
+        <li>Ik werk discreet en hou rekening met de service, zodat de gasten er geen last van hebben.</li>
+      </ul>
+    </div>
+    <div class="box r reveal">
+      <h3>Wat ik nog van jullie wil weten</h3>
+      <ul>
+        <li>Op welke schermen komt de video en hoe lang mag hij duren?</li>
+        <li>Met of zonder muziek? En tekst in het Nederlands, Engels of Frans?</li>
+        <li>Wat moet er op de eindkaart: prijs, uren, "vraag het aan de receptie"?</li>
+        <li>Hebben jullie een logo en huisstijl die ik mag gebruiken?</li>
+        <li>Op welke ochtend is de ontbijtzaal het gezelligst om te filmen?</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- BONUS -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="bonus reveal">
+    <div>
+      <div class="eyebrow">07 · Extra</div>
+      <h2>Eén draaidag, <em>twee video's.</em></h2>
+      <p class="lead">Naast de video voor de tv-schermen kan ik met dezelfde beelden een organische video op mijn eigen TikTok posten. Zo bereikt Parkhotel meteen ook een jong publiek in en rond Gent.</p>
+    </div>
+    <div class="pack">
+      <div class="p h"><div><img src="mood/brunchbord.jpg" alt=""></div>Tv-scherm</div>
+      <span class="plus">+</span>
+      <div class="p v"><div><img src="media/brunch-day-in-my-life.jpg" alt=""></div>TikTok</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta" id="contact"><div class="wrap">
+  <div class="eyebrow" style="justify-content:center">Zin om te starten?</div>
+  <h2>Laten we jullie ontbijt <em>de ster</em> van het scherm maken.</h2>
+  <div class="mailbox"><div><small>Contacteer mijn management</small><b>margaux@maften.com</b></div><button class="btn btn-main" id="copy" type="button">Kopieer</button></div>
+  <div class="row">
+    <a class="btn btn-ghost" href="/portfolio/">Volledig portfolio</a>
+    <a class="btn btn-ghost" href="/mediakit/">Mediakit</a>
+    <a class="btn btn-ghost" href="https://www.tiktok.com/@jennahlamont" target="_blank" rel="noopener">TikTok</a>
+  </div>
+</div></section>
+
+<footer><span class="logo">Jennah Lamont</span><span>UGC creator · Gent · voorstel voor Parkhotel Gent · 2026</span></footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Video"><button class="x" id="lbx" aria-label="Sluiten">×</button><video id="lbv" playsinline controls></video><div class="lbl" id="lbl"></div></div>
+
+<script>
+/* ---------- portfolio ---------- */
+const VIDS=[
+ {f:'brunch-day-in-my-life',c:'food',t:'Day in my life',s:'Brunch in Gent',d:'0:23'},
+ {f:'coffee-run',c:'food',t:'Coffee run',s:'WAY Gent',d:'0:19'},
+ {f:'ohboy-coffeehouse',c:'food',t:'Koffiebar',s:'Oh Boy Coffee House',d:'0:13'},
+ {f:'pizzahut-halloween',c:'food',t:'Event',s:'Halloween × Pizza Hut',d:'0:38'},
+ {f:'alpro-parfait',c:'food',t:'Recept',s:'Parfait × Alpro',d:'0:23'},
+ {f:'acai-bowl',c:'food',t:'Recept',s:'Açaí bowl',d:'0:28'},
+ {f:'caudalie-day-in-my-life',c:'life',t:'Day in my life',s:'Caudalie',d:'0:56'},
+ {f:'nakd-shopping',c:'life',t:'Fashion',s:'NA-KD shopping',d:'0:35'},
+ {f:'day-in-my-life-rite',c:'life',t:'Day in my life',s:'Lifestyle in Gent',d:'0:24'},
+ {f:'day-in-my-life-routine',c:'life',t:'Routine',s:'Beauty & haarverzorging',d:'0:47'},
+ {f:'shopping-short',c:'life',t:'Fashion',s:'Shopping',d:'0:06'}
+];
+const grid=document.getElementById('grid');
+function render(filter){
+  grid.innerHTML='';
+  VIDS.filter(v=>filter==='all'||v.c===filter).forEach(v=>{
+    const el=document.createElement('div');el.className='card';el.tabIndex=0;
+    el.innerHTML=`<img src="media/${v.f}.jpg" alt="${v.s}" loading="lazy"><video muted loop playsinline preload="none" src="media/${v.f}.mp4"></video>
+      ${v.c==='food'?'<span class="tag">Food</span>':''}<span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span>
+      <div class="ov"><small>${v.t} · ${v.d}</small><b>${v.s}</b></div>`;
+    const pv=el.querySelector('video');
+    if(matchMedia('(hover:hover)').matches){
+      el.addEventListener('mouseenter',()=>{pv.play().then(()=>el.classList.add('playing')).catch(()=>{})});
+      el.addEventListener('mouseleave',()=>{pv.pause();el.classList.remove('playing')});
+    }
+    el.addEventListener('click',()=>openLB(v));
+    el.addEventListener('keydown',e=>{if(e.key==='Enter')openLB(v)});
+    grid.appendChild(el);
+  });
+}
+render('food');
+document.getElementById('tabs').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));render(b.dataset.f);
+});
+const lb=document.getElementById('lb'),lbv=document.getElementById('lbv');
+function openLB(v){lbv.src=`media/${v.f}.mp4`;lbv.poster=`media/${v.f}.jpg`;document.getElementById('lbl').textContent=`${v.t} · ${v.s}`;lb.classList.add('on');document.body.classList.add('lb-open');lbv.play().catch(()=>{})}
+function closeLB(){lbv.pause();lbv.removeAttribute('src');lbv.load();lb.classList.remove('on');document.body.classList.remove('lb-open')}
+document.getElementById('lbx').onclick=closeLB;
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLB()});
+
+/* ---------- storyboard scenes (SVG line art) ---------- */
+const S={
+door:`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect width="160" height="90" class="f-c"/>
+ <path class="f-b" d="M52 8h56v82H52z"/><path class="f-w" d="M60 16h40v74H60z" opacity=".55"/>
+ <g class="ln thin"><path d="M70 16v8M90 16v8"/><path d="M66 24h8l-2 4h-4zM86 24h8l-2 4h-4z" class="f-b"/></g>
+ <g class="ln thin"><ellipse cx="72" cy="62" rx="9" ry="3" class="f-w"/><path d="M72 65v10"/><ellipse cx="91" cy="70" rx="9" ry="3" class="f-w"/><path d="M91 73v10"/></g>
+ <circle cx="69" cy="56" r="2.6" class="f-r ln thin"/><circle cx="94" cy="63" r="2.6" class="f-r ln thin"/>
+ <path class="ln f-r" d="M52 8 30 2v88l22-4z"/><path class="ln f-r" d="M108 8l22-6v88l-22-4z"/>
+ <path class="ln" d="M52 8h56v82H52z"/><circle cx="47" cy="50" r="1.4" class="f-d"/><circle cx="113" cy="50" r="1.4" class="f-d"/>
+ <path class="ln pop" d="M80 84v-9m-3 3 3-3 3 3"/></svg>`,
+buffet:`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect width="160" height="90" class="f-b"/>
+ <path class="f-c" d="M0 62h160v28H0z"/><path class="ln" d="M0 62h160"/>
+ <path class="ln f-w" d="M18 62c0-14 34-14 34 0z"/>
+ <g class="ln f-r"><path d="M22 52c4-6 12-6 16 0-5-2-11-2-16 0z"/><path d="M32 48c4-6 12-6 16 0-5-2-11-2-16 0z"/><path d="M26 44c4-6 12-6 16 0-5-2-11-2-16 0z"/></g>
+ <path class="ln f-w" d="M70 20h22l-3 14H73z"/><path class="ln" d="M92 24h5a3 3 0 0 1 0 6h-6"/><path class="ln" d="M73 34c-2 6 3 10 6 18"/>
+ <path class="ln pop" d="M79 40v14" stroke-dasharray="2 3"/>
+ <path class="ln f-w" d="M70 52h18l-2 10H72z"/><path class="ln" d="M88 55h3a2.5 2.5 0 0 1 0 5h-3"/>
+ <path class="ln f-w" d="M112 36h14l-2 26h-10z"/><path class="f-b" d="M113.6 44h10.8l-1.3 16.5h-8.2z" opacity=".9"/><path class="ln" d="M119 36l4-10"/>
+ <circle cx="140" cy="56" r="5" class="ln f-p"/><circle cx="148" cy="58" r="4" class="ln f-r"/><circle cx="134" cy="60" r="3" class="ln f-b"/>
+ <path class="ln thin" d="M8 14l3 3m0-3-3 3M150 12l3 3m0-3-3 3"/></svg>`,
+top:`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect width="160" height="90" class="f-r"/>
+ <rect x="14" y="8" width="132" height="74" rx="6" class="ln f-c"/>
+ <circle cx="48" cy="36" r="15" class="ln f-w"/><circle cx="48" cy="36" r="10" class="ln thin"/>
+ <path class="ln f-b" d="M41 38c3-7 11-7 14 0-4-2-10-2-14 0z"/>
+ <circle cx="104" cy="52" r="15" class="ln f-w"/><circle cx="104" cy="52" r="10" class="ln thin"/>
+ <circle cx="100" cy="50" r="3" class="f-p"/><circle cx="107" cy="49" r="2.5" class="f-b ln thin"/><circle cx="104" cy="56" r="2.6" class="f-r ln thin"/>
+ <circle cx="78" cy="22" r="7" class="ln f-w"/><circle cx="78" cy="22" r="4.5" style="fill:#c79a74"/><path class="ln" d="M85 22h4"/>
+ <circle cx="130" cy="26" r="6" class="ln f-w"/><circle cx="130" cy="26" r="4" class="f-b"/>
+ <path class="ln f-c" d="M30 66h22v9H30z"/><path class="ln thin" d="M33 69h16M33 72h10"/>
+ <path class="ln f-w" d="M146 60c-12 0-22 2-28 6l2 6c6-2 14-3 26-3z"/>
+ <path class="ln pop" d="M118 66l-8 4m0 0 4 1m-4-1 1-4"/></svg>`,
+eat:`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect width="160" height="90" class="f-c"/>
+ <circle cx="130" cy="18" r="22" class="f-b" opacity=".7"/>
+ <path class="f-r" d="M0 70h160v20H0z"/><path class="ln" d="M0 70h160"/>
+ <path class="ln f-w" d="M44 40h22l-2 24H46z"/><path class="ln" d="M66 46h4a4 4 0 0 1 0 8h-5"/>
+ <path class="ln f-w" d="M92 40h22l-2 24H94z"/><path class="ln" d="M92 46h-4a4 4 0 0 0 0 8h5"/>
+ <path class="ln thin" d="M52 34c-2-4 2-6 0-10M58 34c-2-4 2-6 0-10M100 34c-2-4 2-6 0-10M106 34c-2-4 2-6 0-10"/>
+ <path class="ln pop" d="M79 34v-8M73 36l-4-5M85 36l4-5"/>
+ <path class="ln f-b" d="M16 64c4-9 16-9 20 0-6-3-14-3-20 0z"/><path class="ln f-b" d="M122 66c3-7 13-7 16 0-5-2-11-2-16 0z"/></svg>`,
+sfeer:`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect width="160" height="90" class="f-c"/>
+ <rect x="10" y="6" width="44" height="50" rx="2" class="ln f-b"/><path class="ln thin" d="M32 6v50M10 31h44"/>
+ <rect x="106" y="6" width="44" height="50" rx="2" class="ln f-b"/><path class="ln thin" d="M128 6v50M106 31h44"/>
+ <path d="M54 22 96 90H64L30 56z" class="f-b" opacity=".45"/>
+ <g class="ln thin"><path d="M80 4v10"/><path d="M73 14h14l-3 5h-8z" class="f-r"/></g>
+ <g><circle cx="38" cy="58" r="5" class="ln f-r"/><path class="ln f-r" d="M30 74c0-7 16-7 16 0z"/>
+ <circle cx="58" cy="60" r="5" class="ln f-b"/><path class="ln f-b" d="M50 76c0-7 16-7 16 0z"/>
+ <circle cx="100" cy="58" r="5" class="ln f-w"/><path class="ln f-w" d="M92 74c0-7 16-7 16 0z"/>
+ <circle cx="122" cy="60" r="5" class="ln f-r"/><path class="ln f-r" d="M114 76c0-7 16-7 16 0z"/>
+ <circle cx="80" cy="54" r="4.4" class="ln f-p"/><path class="ln f-p" d="M73 68c0-6 14-6 14 0z"/></g>
+ <path class="f-w ln" d="M24 74h44v4H24zM88 74h48v4H88z"/>
+ <path class="ln thin pop" d="M46 50c-1-3 1-4 0-7M110 50c-1-3 1-4 0-7"/></svg>`,
+end:`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect width="160" height="90" class="f-d"/>
+ <circle cx="80" cy="45" r="60" fill="none" stroke="#f6e7a8" stroke-opacity=".12"/><circle cx="80" cy="45" r="44" fill="none" stroke="#f6e7a8" stroke-opacity=".12"/>
+ <text x="80" y="38" text-anchor="middle" class="sv-t" style="fill:#f6e7a8;font-size:15px;font-style:italic">Goedemorgen.</text>
+ <text x="80" y="52" text-anchor="middle" style="fill:#fff;font:500 6.2px Jost,sans-serif;letter-spacing:1.4px">ONTBIJT IN HET PARKHOTEL</text>
+ <rect x="44" y="58" width="72" height="12" rx="6" fill="#f6e7a8"/><text x="80" y="66" text-anchor="middle" style="fill:#6b1d36;font:600 4.6px Jost,sans-serif;letter-spacing:.8px">VRAAG HET AAN DE RECEPTIE</text></svg>`
+};
+const SHOTS=[
+ {k:'door',sec:6,col:'#6b1d36',t:'Binnenkomen',d:'We stappen de ontbijtzaal binnen: de deuren gaan open en het licht valt naar binnen. De kijker voelt zich meteen gast.',cam:['POV','Gimbal','Push-in']},
+ {k:'buffet',sec:12,col:'#f0306e',t:'Opscheppen & close-ups',d:'Een croissant van het buffet nemen, koffie die wordt ingeschonken, vers fruit en sap. Close-ups met textuur.',cam:['Close-up','Slow motion','Detail']},
+ {k:'top',sec:8,col:'#e8c5be',t:'Tafel van bovenaf',d:'In bovenaanzicht zien we hoe alles op tafel wordt gezet: borden, koffie, fruit. Handen schuiven in en uit beeld.',cam:['Top-down','Statisch','Stop-motion feel']},
+ {k:'eat',sec:7,col:'#c9a27e',t:'Genieten',d:'Een hap, een slok, klinken met koffie. Natuurlijke momenten, zonder poseren.',cam:['Medium shot','Handheld','Natuurlijk']},
+ {k:'sfeer',sec:8,col:'#8d3a55',t:'Gezellige drukte',d:'Wijde sfeerbeelden van de volle ontbijtzaal: ochtendlicht, gezelschap, het geroezemoes van een goede start.',cam:['Wide','Slider','Ochtendlicht']},
+ {k:'end',sec:4,col:'#f6e7a8',t:'Eindkaart',d:'Een korte afsluiter in jullie huisstijl, bijvoorbeeld met de ontbijturen of "vraag het aan de receptie".',cam:['Logo','Call-to-action']}
+];
+const board=document.getElementById('board'),bar=document.getElementById('bar'),legend=document.getElementById('legend');
+const total=SHOTS.reduce((a,s)=>a+s.sec,0);let acc=0;
+SHOTS.forEach((s,i)=>{
+  const from=acc;acc+=s.sec;const fmt=n=>`0:${String(n).padStart(2,'0')}`;
+  const el=document.createElement('div');el.className='shot reveal';
+  el.innerHTML=`<div class="frame">${S[s.k]}<span class="no">SHOT ${String(i+1).padStart(2,'0')}</span><span class="sec">${fmt(from)}–${fmt(acc)}</span></div>
+   <div class="body"><h3>${s.t}</h3><p>${s.d}</p><div class="cam">${s.cam.map(c=>`<span>${c}</span>`).join('')}</div></div>`;
+  board.appendChild(el);
+  const b=document.createElement('i');b.style.width=(s.sec/total*100)+'%';b.style.background=s.col;b.title=s.t;bar.appendChild(b);
+  legend.insertAdjacentHTML('beforeend',`<span><i style="background:${s.col}"></i>${s.t}</span>`);
+});
+
+/* ---------- TV animatic ---------- */
+const tv=document.getElementById('tv'),cap=document.getElementById('tvCap'),prog=document.getElementById('tvProg');
+const scenes=SHOTS.map(s=>{const d=document.createElement('div');d.className='scene';d.innerHTML=S[s.k];tv.prepend(d);return d});
+let cur=0;const DUR=4200;
+function show(i){scenes.forEach((s,j)=>s.classList.toggle('on',j===i));cap.innerHTML=`<b>${String(i+1).padStart(2,'0')}</b><span>${SHOTS[i].t}</span>`;
+  prog.style.transition='none';prog.style.width=(i/SHOTS.length*100)+'%';requestAnimationFrame(()=>{requestAnimationFrame(()=>{prog.style.transition=`width ${DUR}ms linear`;prog.style.width=((i+1)/SHOTS.length*100)+'%'})})}
+show(0);setInterval(()=>{cur=(cur+1)%SHOTS.length;show(cur)},DUR);
+
+/* ---------- inspiration reels ---------- */
+const REELS=[
+ {id:'Deq1a7OiWsr',w:'Inspiratie 1'},
+ {id:'Dft_vHkzpNh',w:'Inspiratie 2'},
+ {id:'DUGqIvbD7GD',w:'Inspiratie 3'},
+ {id:'DQo_gh3CER2',w:'Inspiratie 4'}
+];
+const reels=document.getElementById('reels');
+REELS.forEach((r,i)=>{reels.insertAdjacentHTML('beforeend',`<div class="reel"><div class="top"><span>${r.w}</span><span>0${i+1}/0${REELS.length}</span></div>
+ <iframe src="https://www.instagram.com/reel/${r.id}/embed/" loading="lazy" allowtransparency="true" allow="encrypted-media" title="Instagram reel ${i+1}"></iframe>
+ <div class="why"><a href="https://www.instagram.com/reel/${r.id}/" target="_blank" rel="noopener">Open op Instagram →</a></div></div>`)});
+
+/* ---------- copy + reveal ---------- */
+document.getElementById('copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText('margaux@maften.com').then(()=>{e.target.textContent='Gekopieerd ✓';setTimeout(()=>e.target.textContent='Kopieer',2000)})};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
