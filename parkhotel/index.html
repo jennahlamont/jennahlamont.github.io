@@ -123,6 +123,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .proof div{flex:1 1 220px;background:#fff;border:1px solid var(--rose);border-radius:18px;padding:18px 20px}
 .proof b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;color:var(--bordeaux);display:block;line-height:1}
 .proof span{font-size:14px;color:var(--muted)}
+.proof .big{flex:1 1 100%;background:var(--bordeaux);border-color:var(--bordeaux);padding:28px 30px}
+.proof .big b{color:#fff;font-size:clamp(38px,5vw,64px);font-style:italic;margin-bottom:8px}
+.proof .big span{color:var(--butter);font-size:17px}
 
 /* IDEA */
 .goal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -230,6 +233,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .pack .p.h div{width:200px;aspect-ratio:16/9}
 .pack .p.v div{width:84px;aspect-ratio:9/16}
 .pack .p img{width:100%;height:100%;object-fit:cover}
+@media(max-width:560px){.pack{gap:10px}.pack .p.h div{width:150px}.pack .p.v div{width:64px}.bonus{padding:24px 18px}.bonus h2{font-size:34px}}
 .pack .plus{font-family:"Cormorant Garamond",serif;font-size:44px;color:var(--bordeaux);align-self:center}
 
 .cta{text-align:center}
@@ -289,7 +293,6 @@ footer .logo{font-size:30px}
       <div class="tv-prog"><i id="tvProg"></i></div>
     </div></div>
     <div class="tv-stand"></div><div class="tv-foot"></div>
-    <div class="tv-sub">Animatie van het storyboard · de echte video wordt gefilmd bij jullie</div>
   </div>
 </div></header>
 
@@ -309,8 +312,9 @@ footer .logo{font-size:30px}
   </div>
   <div class="grid" id="grid"></div>
   <div class="proof reveal">
-    <div><b>Herhaalde</b><span>samenwerkingen met merken die terugkomen</span></div>
-    <div><b>2 merken</b><span>gebruikten mijn video achteraf als betaalde ad</span></div>
+    <div class="big"><b>Herhaalde samenwerkingen</b><span>Merken komen bij me terug. Wondr bijvoorbeeld al tot 5 keer.</span></div>
+    <div><b>3 merken</b><span>gebruikten mijn video achteraf als betaalde ad</span></div>
+    <div><b>Aesthetic</b><span>ervaring met het maken van aesthetic, gezellige en mooie beelden</span></div>
     <div><b>Gent</b><span>lokaal, flexibel en snel ter plaatse</span></div>
   </div>
 </div></section>
@@ -319,7 +323,7 @@ footer .logo{font-size:30px}
 <section id="idee"><div class="wrap">
   <div class="sec-head reveal"><div>
     <div class="eyebrow">02 · Het idee</div>
-    <h2>Eén video die het ontbijt <em>verkoopt</em>, zonder dat iemand iets hoeft te zeggen.</h2>
+    <h2>Jullie ontbijt in de <em>spotlight</em>, op elk scherm.</h2>
   </div></div>
   <div class="goal">
     <article class="reveal"><span class="n">1</span><div class="ic"><svg viewBox="0 0 24 24" class="ln"><rect x="3" y="5" width="18" height="11" rx="2"/><path d="M9 20h6M12 16v4"/></svg></div>
@@ -339,7 +343,7 @@ footer .logo{font-size:30px}
 <section class="sb" id="storyboard"><div class="wrap">
   <div class="sec-head reveal"><div>
     <div class="eyebrow">03 · Storyboard</div>
-    <h2>Van de deur tot de <em>laatste slok koffie.</em></h2>
+    <h2>Van de inkom tot de <em>laatste slok koffie.</em></h2>
     <p class="lead">Zo bouw ik de video op, shot per shot. De timing is een richtlijn: we stemmen de lengte af op jullie schermen.</p>
   </div></div>
   <div class="board" id="board"></div>
@@ -350,36 +354,12 @@ footer .logo{font-size:30px}
   </div>
 </div></section>
 
-<!-- MOOD -->
-<section id="mood"><div class="wrap">
-  <div class="sec-head reveal"><div>
-    <div class="eyebrow">04 · Look &amp; feel</div>
-    <h2>Warm, clean en <em>aesthetic.</em></h2>
-    <p class="lead">Beelden uit mijn eigen video's. Dezelfde look breng ik naar jullie ontbijtzaal, maar dan horizontaal gefilmd.</p>
-  </div></div>
-  <div class="mood-grid reveal">
-    <figure><img src="mood/brunchbord.jpg" alt="Brunchborden met toast en fruit"></figure>
-    <figure><img src="mood/vitrine.jpg" alt="Gebak in een vitrine"></figure>
-    <figure><img src="mood/latte.jpg" alt="Cappuccino met latte art"></figure>
-    <figure class="word">yum</figure>
-    <figure><img src="mood/croissant.jpg" alt="Croissant op een bordje"></figure>
-    <figure><img src="mood/koekjes.jpg" alt="Croissants en koekjes op een toog"></figure>
-    <figure><img src="mood/koffie-tafel.jpg" alt="Koffie op een tafel"></figure>
-  </div>
-  <div class="feel">
-    <div class="reveal"><b>Licht</b><span>Zacht ochtendlicht, liefst bij de ramen. Geen harde flits.</span></div>
-    <div class="reveal"><b>Tempo</b><span>Rustig en vloeiend, met trage camerabewegingen. Past bij een hotelscherm.</span></div>
-    <div class="reveal"><b>Details</b><span>Close-ups met textuur: krokante croissant, koffie die wordt ingeschonken, vers fruit.</span></div>
-    <div class="reveal"><b>Tekst</b><span>Minimaal en in jullie huisstijl, zodat het beeld het werk doet.</span></div>
-  </div>
-</div></section>
-
 <!-- INSPIRATIE -->
 <section class="insp" id="inspiratie"><div class="wrap">
   <div class="sec-head reveal"><div>
-    <div class="eyebrow">05 · Inspiratie</div>
+    <div class="eyebrow">04 · Inspiratie</div>
     <h2>Video's die de <em>vibe</em> vatten.</h2>
-    <p class="lead">Referenties voor de stijl, de shots en het tempo dat ik voor ogen heb.</p>
+    <p class="lead">Referenties voor de stijl, de shots of het tempo dat ik voor ogen heb.</p>
     <p class="hint">Swipe of scroll opzij voor alle voorbeelden →</p>
   </div></div>
   <div class="reels" id="reels"></div>
@@ -388,7 +368,7 @@ footer .logo{font-size:30px}
 <!-- AANPAK -->
 <section id="aanpak"><div class="wrap">
   <div class="sec-head reveal"><div>
-    <div class="eyebrow">06 · Aanpak</div>
+    <div class="eyebrow">05 · Aanpak</div>
     <h2>Zo gaan we <em>te werk.</em></h2>
   </div></div>
   <div class="steps">
@@ -412,9 +392,10 @@ footer .logo{font-size:30px}
       <ul>
         <li>Op welke schermen komt de video en hoe lang mag hij duren?</li>
         <li>Met of zonder muziek? En tekst in het Nederlands, Engels of Frans?</li>
-        <li>Wat moet er op de eindkaart: prijs, uren, "vraag het aan de receptie"?</li>
+        <li>Moet er naast de ontbijturen (7u tot 11u) nog iets op de eindkaart, zoals de prijs?</li>
         <li>Hebben jullie een logo en huisstijl die ik mag gebruiken?</li>
         <li>Op welke ochtend is de ontbijtzaal het gezelligst om te filmen?</li>
+        <li>Is er een mogelijkheid om samen te werken met Nexum? Zo kan hij zorgen voor zowel horizontale als verticale beelden, en kan ik met mijn gsm een behind the scenes filmen om te delen op mijn sociale media.</li>
       </ul>
     </div>
   </div>
@@ -424,7 +405,7 @@ footer .logo{font-size:30px}
 <section style="padding-top:0"><div class="wrap">
   <div class="bonus reveal">
     <div>
-      <div class="eyebrow">07 · Extra</div>
+      <div class="eyebrow">06 · Extra</div>
       <h2>Eén draaidag, <em>twee video's.</em></h2>
       <p class="lead">Naast de video voor de tv-schermen kan ik met dezelfde beelden een organische video op mijn eigen TikTok posten. Zo bereikt Parkhotel meteen ook een jong publiek in en rond Gent.</p>
     </div>
@@ -439,7 +420,7 @@ footer .logo{font-size:30px}
 <!-- CTA -->
 <section class="cta" id="contact"><div class="wrap">
   <div class="eyebrow" style="justify-content:center">Zin om te starten?</div>
-  <h2>Laten we jullie ontbijt <em>de ster</em> van het scherm maken.</h2>
+  <h2>Klaar om jullie ontbijt <em>in de kijker</em> te zetten?</h2>
   <div class="mailbox"><div><small>Contacteer mijn management</small><b>margaux@maften.com</b></div><button class="btn btn-main" id="copy" type="button">Kopieer</button></div>
   <div class="row">
     <a class="btn btn-ghost" href="/portfolio/">Volledig portfolio</a>
@@ -552,15 +533,15 @@ end:`<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect width=
  <circle cx="80" cy="45" r="60" fill="none" stroke="#f6e7a8" stroke-opacity=".12"/><circle cx="80" cy="45" r="44" fill="none" stroke="#f6e7a8" stroke-opacity=".12"/>
  <text x="80" y="38" text-anchor="middle" class="sv-t" style="fill:#f6e7a8;font-size:15px;font-style:italic">Ontbijt</text>
  <text x="80" y="52" text-anchor="middle" style="fill:#fff;font:500 6.2px Jost,sans-serif;letter-spacing:1.4px">IN HET PARKHOTEL</text>
- <rect x="44" y="58" width="72" height="12" rx="6" fill="#f6e7a8"/><text x="80" y="66" text-anchor="middle" style="fill:#6b1d36;font:600 4.6px Jost,sans-serif;letter-spacing:.8px">VRAAG HET AAN DE RECEPTIE</text></svg>`
+ <rect x="44" y="58" width="72" height="12" rx="6" fill="#f6e7a8"/><text x="80" y="66" text-anchor="middle" style="fill:#6b1d36;font:600 4.6px Jost,sans-serif;letter-spacing:.8px">VAN 7U TOT 11U</text></svg>`
 };
 const SHOTS=[
- {k:'door',sec:6,col:'#6b1d36',t:'Binnenkomen',d:'We stappen de ontbijtzaal binnen: de deuren gaan open en het licht valt naar binnen. De kijker voelt zich meteen gast.',cam:['POV','Gimbal','Push-in']},
+ {k:'door',sec:6,col:'#6b1d36',t:'Binnenkomen',d:'We stappen de ontbijtzaal binnen: de deuren gaan open en we brengen de gezellige sfeer in beeld.',cam:['Push-in']},
  {k:'buffet',sec:12,col:'#f0306e',t:'Opscheppen & close-ups',d:'Een croissant van het buffet nemen, koffie die wordt ingeschonken, vers fruit en sap. Close-ups met textuur.',cam:['Close-up','Slow motion','Detail']},
  {k:'top',sec:8,col:'#e8c5be',t:'Tafel van bovenaf',d:'In bovenaanzicht zien we hoe alles op tafel wordt gezet: borden, koffie, fruit. Handen schuiven in en uit beeld.',cam:['Top-down','Statisch','Stop-motion feel']},
  {k:'eat',sec:7,col:'#c9a27e',t:'Genieten',d:'Een hap, een slok, klinken met koffie. Natuurlijke momenten, zonder poseren.',cam:['Medium shot','Handheld','Natuurlijk']},
- {k:'sfeer',sec:8,col:'#8d3a55',t:'Gezellige drukte',d:'Wijde sfeerbeelden van de volle ontbijtzaal: ochtendlicht, gezelschap, het geroezemoes van een goede start.',cam:['Wide','Slider','Ochtendlicht']},
- {k:'end',sec:4,col:'#f6e7a8',t:'Eindkaart',d:'Een korte afsluiter in jullie huisstijl, bijvoorbeeld met de ontbijturen of "vraag het aan de receptie".',cam:['Logo','Call-to-action']}
+ {k:'sfeer',sec:8,col:'#8d3a55',t:'Gezellige drukte',d:'Sfeerbeelden van de volle ontbijtzaal: ochtendlicht, gezelschap, blije gezichten.',cam:['Wide','Slider','Ochtendlicht']},
+ {k:'end',sec:4,col:'#f6e7a8',t:'Eindkaart',d:'Een korte afsluiter in jullie huisstijl met de ontbijturen: van 7 tot 11 uur.',cam:['Logo','Ontbijturen']}
 ];
 const board=document.getElementById('board'),bar=document.getElementById('bar'),legend=document.getElementById('legend');
 const total=SHOTS.reduce((a,s)=>a+s.sec,0);let acc=0;
