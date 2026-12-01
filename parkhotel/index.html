@@ -249,6 +249,8 @@ footer .logo{font-size:30px}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(42,10,20,.92);display:none;align-items:center;justify-content:center;padding:20px}
 .lb.on{display:flex}
 .lb video{max-height:86vh;max-width:min(92vw,480px);border-radius:22px;background:#000;box-shadow:0 0 0 8px #1b0a10,0 40px 80px rgba(0,0,0,.6)}
+.lb video::-webkit-media-controls-start-playback-button,.lb video::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none}
+.lb .snd{position:absolute;bottom:52px;left:50%;transform:translateX(-50%);border:0;border-radius:99px;background:#fff;color:var(--bordeaux);font-size:13px;font-weight:600;padding:10px 18px}
 .lb .x{position:absolute;top:18px;right:18px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--bordeaux);font-size:22px}
 .lb .lbl{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 
@@ -323,7 +325,7 @@ footer .logo{font-size:30px}
 <section id="idee"><div class="wrap">
   <div class="sec-head reveal"><div>
     <div class="eyebrow">02 · Het idee</div>
-    <h2>Jullie ontbijt in de <em>spotlight</em>, op elk scherm.</h2>
+    <h2>Jullie ontbijt in de <em>spotlights</em>, op elk scherm.</h2>
   </div></div>
   <div class="goal">
     <article class="reveal"><span class="n">1</span><div class="ic"><svg viewBox="0 0 24 24" class="ln"><rect x="3" y="5" width="18" height="11" rx="2"/><path d="M9 20h6M12 16v4"/></svg></div>
@@ -431,7 +433,7 @@ footer .logo{font-size:30px}
 
 <footer><span class="logo">Jennah Lamont</span><span>UGC creator · Gent · voorstel voor Parkhotel Gent · 2026</span></footer>
 
-<div class="lb" id="lb" role="dialog" aria-label="Video"><button class="x" id="lbx" aria-label="Sluiten">×</button><video id="lbv" playsinline controls></video><div class="lbl" id="lbl"></div></div>
+<div class="lb" id="lb" role="dialog" aria-label="Video"><button class="x" id="lbx" aria-label="Sluiten">×</button><video id="lbv" playsinline webkit-playsinline preload="auto"></video><button class="snd" id="snd" type="button" hidden>🔇 Tik voor geluid</button><div class="lbl" id="lbl"></div></div>
 
 <script>
 /* ---------- portfolio ---------- */
@@ -472,8 +474,13 @@ document.getElementById('tabs').addEventListener('click',e=>{
   document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));render(b.dataset.f);
 });
 const lb=document.getElementById('lb'),lbv=document.getElementById('lbv');
-function openLB(v){lbv.src=`media/${v.f}.mp4`;lbv.poster=`media/${v.f}.jpg`;document.getElementById('lbl').textContent=`${v.t} · ${v.s}`;lb.classList.add('on');document.body.classList.add('lb-open');lbv.play().catch(()=>{})}
-function closeLB(){lbv.pause();lbv.removeAttribute('src');lbv.load();lb.classList.remove('on');document.body.classList.remove('lb-open')}
+const snd=document.getElementById('snd');
+function openLB(v){lbv.src=`media/${v.f}.mp4`;lbv.poster=`media/${v.f}.jpg`;lbv.loop=true;document.getElementById('lbl').textContent=`${v.t} · ${v.s}`;lb.classList.add('on');document.body.classList.add('lb-open');
+  snd.hidden=true;lbv.muted=false;
+  lbv.play().catch(()=>{lbv.muted=true;snd.hidden=false;lbv.play().catch(()=>{})})}
+snd.onclick=e=>{e.stopPropagation();lbv.muted=false;snd.hidden=true;lbv.play().catch(()=>{})};
+lbv.onclick=e=>{e.stopPropagation();if(lbv.muted){lbv.muted=false;snd.hidden=true}else if(lbv.paused)lbv.play();else lbv.pause()};
+function closeLB(){lbv.pause();lbv.removeAttribute('src');lbv.load();snd.hidden=true;lb.classList.remove('on');document.body.classList.remove('lb-open')}
 document.getElementById('lbx').onclick=closeLB;
 lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
 addEventListener('keydown',e=>{if(e.key==='Escape')closeLB()});
