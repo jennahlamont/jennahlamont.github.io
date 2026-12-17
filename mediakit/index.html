@@ -193,6 +193,25 @@
   .card.playing .play{opacity:0}
   .card .dur{position:absolute;left:6cqw;bottom:6cqw;z-index:3;padding:1.6cqw 3cqw;border-radius:3cqw;background:rgba(42,21,25,.6);color:#fff;font:600 4.4cqw Jost;letter-spacing:.04em}
   .card-meta{margin-top:14px;padding-left:2px}
+  /* uitgelichte video met statistieken */
+  .card.feat{grid-column:span 2}
+  .feat-in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+  .feat-stats{position:relative;align-self:stretch;margin-bottom:62px;background:linear-gradient(165deg,var(--bordeaux) 0%,var(--bordeaux-deep) 100%);color:#fff;border-radius:26px;padding:24px 20px 22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 26px 44px -26px rgba(74,16,36,.75);transform:rotate(1.2deg);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .card.feat:hover .feat-stats{transform:rotate(0deg) translateY(-4px)}
+  .feat-stats::before{content:"";position:absolute;top:-11px;left:50%;width:74px;height:22px;transform:translateX(-50%) rotate(-4deg);background:rgba(240,48,110,.82);border-radius:2px}
+  .feat-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--pop);color:#fff;font:600 10.5px Jost;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:99px}
+  .feat-badge i{width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:featPulse 1.8s infinite}
+  @keyframes featPulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}70%{box-shadow:0 0 0 8px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+  .feat-kicker{font-size:12.5px;color:#f3c9d6;letter-spacing:.02em}
+  .feat-views{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:12px}
+  .feat-views b{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(48px,5vw,68px);line-height:.85}
+  .feat-views span{font:600 11px Jost;letter-spacing:.2em;text-transform:uppercase;color:#f3c9d6}
+  .feat-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .feat-list li{display:grid;grid-template-columns:20px auto 1fr;align-items:baseline;gap:9px}
+  .feat-list svg{width:17px;height:17px;fill:var(--pop);align-self:center}
+  .feat-list b{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:26px;line-height:1}
+  .feat-list span{font-size:13px;color:#f3c9d6}
+  .feat-note{margin-top:auto;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.82)}
   .card-meta .fmt{display:block;font:600 11px Jost;letter-spacing:.18em;text-transform:uppercase;color:var(--pop)}
   .card-meta .br{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600;color:var(--ink);line-height:1.15;margin-top:2px}
   .card-meta .ni{font-size:13px;color:var(--muted)}
@@ -572,6 +591,13 @@
     .tl-foot{font-size:12px}
     .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
     .card-meta .br{font-size:18px}
+    .feat-in{gap:14px}
+    .feat-stats{padding:20px 14px 16px;gap:10px;border-radius:20px;margin-bottom:56px}
+    .feat-badge{font-size:9px;letter-spacing:.1em;padding:6px 9px;gap:6px}
+    .feat-kicker{font-size:11px}
+    .feat-views b{font-size:44px}
+    .feat-list b{font-size:21px} .feat-list span{font-size:11.5px} .feat-list li{grid-template-columns:16px auto 1fr;gap:6px} .feat-list svg{width:14px;height:14px}
+    .feat-note{font-size:11px}
     .lb-stage{height:min(58vh,560px)}
   }
   @media (prefers-reduced-motion:reduce){
@@ -961,11 +987,12 @@ var CLIP_PATH = '../videos/clips/', CLIP_BEATS = 6;
    WERK: één regel per video. cat: beauty | fashion | lifestyle
    ========================================================= */
 var WERK = [   /* fav:1 = staat bij "Favorieten"; volgorde hier = volgorde op de site */
+  { brand:'Vitakruid',       cat:'lifestyle', fav:1, feat:1, format:'How to use', dur:'0:38', file:'vitakruid',
+    stats:{ views:['2,3M','2.3M'], likes:['1.811','1,811'], comments:['45','45'], saves:['270','270'] } },
   { brand:'Wondr',           cat:'beauty',    fav:1, format:'Multiple formats', dur:'0:48', file:'wondr-liquids' },
   { brand:'Wondr',           cat:'beauty',    fav:1, format:'Multiple formats', dur:'0:56', file:'wondr' },
   { brand:'Just Russel',     cat:'lifestyle', fav:1, format:'Testimonial',      dur:'0:36', file:'justrussel' },
   { brand:'NA-KD',           cat:'fashion',   fav:1, format:'Try-on haul',      dur:'1:22', file:'nakd-jeans' },
-  { brand:'Vitakruid',       cat:'lifestyle', fav:1, format:'How to use',       dur:'0:38', file:'vitakruid' },
   { brand:'Pizza Hut',       cat:'lifestyle', fav:1, format:'Taste test',       dur:'0:38', file:'pizzahut' },
   { brand:"L'Oréal",         cat:'beauty',    fav:1, format:'Product demo & problem-solution', dur:'0:17', file:'loreal' },
   { brand:'Caudalie',        cat:'beauty',    fav:0, format:'Skincare routine', dur:'0:24', file:'caudalie' },
@@ -1075,7 +1102,33 @@ function isEN(){ return window.LANG==='en'; }
   /* ---------- werk ---------- */
   var grid=document.getElementById('grid');
   var playIc='<svg viewBox="0 0 16 16"><path d="M4 2.5v11l9.5-5.5z"/></svg>';
+  var hIc='<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.1 4.4 2.6.8-1.5 2.3-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>',
+      cIc='<svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.6c0 2.6 1.4 4.9 3.6 6.5L5 21.5l4.1-2.2c.9.2 1.9.3 2.9.3 5.5 0 10-3.9 10-8.6S17.5 3 12 3zm-4.5 9.9a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4.5 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4.5 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z"/></svg>',
+      sIc='<svg viewBox="0 0 24 24"><path d="M6 2.5h12a1 1 0 0 1 1 1v18l-7-4.6-7 4.6v-18a1 1 0 0 1 1-1z"/></svg>';
+  function featStats(s){
+    return '<div class="feat-stats">'+
+      '<span class="feat-badge"><i></i><span>Spark Ads</span></span>'+
+      '<span class="feat-kicker" data-en="Paid partnership · run as an ad">Paid partnership · ingezet als ad</span>'+
+      '<div class="feat-views"><b data-en="'+s.views[1]+'">'+s.views[0]+'</b><span>views</span></div>'+
+      '<ul class="feat-list">'+
+        '<li>'+hIc+'<b data-en="'+s.likes[1]+'">'+s.likes[0]+'</b><span>likes</span></li>'+
+        '<li>'+cIc+'<b>'+s.comments[0]+'</b><span data-en="comments">reacties</span></li>'+
+        '<li>'+sIc+'<b>'+s.saves[0]+'</b><span data-en="saves">keer bewaard</span></li>'+
+      '</ul>'+
+      '<span class="feat-note" data-en="Vitakruid ran this video as a Spark Ad: a paid ad straight from my account.">Vitakruid zette deze video in als Spark Ad: een betaalde advertentie rechtstreeks vanaf mijn account.</span>'+
+    '</div>';
+  }
   var html=WERK.map(function(v,i){
+    if (v.feat) return '<button class="card feat" data-cat="'+v.cat+'" data-fav="1" data-i="'+i+'" aria-label="Bekijk '+v.format+' voor '+v.brand+'">'+
+      '<div class="feat-in"><div class="feat-left">'+
+      '<div class="iphone-wrap"><div class="iphone"><div class="scr">'+
+        '<img src="'+WERK_PATH+v.file+'.jpg" alt="" loading="lazy">'+
+        '<video muted playsinline preload="none" data-src="'+WERK_PATH+v.file+'.mp4"></video>'+
+        '<div class="island"></div><div class="sbar-slot"></div>'+
+        '<span class="play">'+playIc+'</span><span class="dur">▶ '+v.dur+'</span>'+
+      '</div></div></div>'+
+      '<div class="card-meta"><span class="fmt"'+(v.formatEn?' data-en="'+v.formatEn+'"':'')+'>'+v.format+'</span><span class="br">'+v.brand+'</span><span class="ni" data-en="'+NICHE_EN[v.cat]+'">'+NICHE[v.cat]+'</span></div>'+
+      '</div>'+featStats(v.stats)+'</div></button>';
     return '<button class="card" data-cat="'+v.cat+'" data-fav="'+(v.fav?1:0)+'" data-i="'+i+'" style="animation-delay:'+(i%6*80)+'ms" aria-label="Bekijk '+v.format+' voor '+v.brand+'">'+
       '<div class="iphone-wrap"><div class="iphone"><div class="scr">'+
         '<img src="'+WERK_PATH+v.file+'.jpg" alt="" loading="lazy">'+
