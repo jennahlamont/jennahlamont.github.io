@@ -428,7 +428,7 @@ footer .logo{font-size:30px}
 <section class="cta" id="contact"><div class="wrap">
   <div class="eyebrow" style="justify-content:center">Zin om te starten?</div>
   <h2>Klaar om jullie ontbijt <em>in de kijker</em> te zetten?</h2>
-  <div class="mailbox"><div><small>Contacteer mijn management</small><b>margaux@maften.com</b></div><button class="btn btn-main" id="copy" type="button">Kopieer</button></div>
+  <div class="mailbox"><div><small>Contacteer mijn management</small><b>christophe@maften.com</b></div><button class="btn btn-main" id="copy" type="button">Kopieer</button></div>
   <div class="row">
     <a class="btn btn-ghost" href="/portfolio/">Volledig portfolio</a>
     <a class="btn btn-ghost" href="/mediakit/">Mediakit</a>
@@ -586,7 +586,7 @@ Object.entries(GROUPS).forEach(([gid,ids])=>{const box=document.getElementById(g
  <div class="why"><a href="https://www.instagram.com/reel/${id}/" target="_blank" rel="noopener">Open op Instagram →</a></div></div>`)})});
 
 /* ---------- copy + reveal ---------- */
-document.getElementById('copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText('margaux@maften.com').then(()=>{e.target.textContent='Gekopieerd ✓';setTimeout(()=>e.target.textContent='Kopieer',2000)})};
+document.getElementById('copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText('christophe@maften.com').then(()=>{e.target.textContent='Gekopieerd ✓';setTimeout(()=>e.target.textContent='Kopieer',2000)})};
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
